@@ -24,6 +24,13 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=fXxVsVpTC-s">
+        <img src="https://img.youtube.com/vi/fXxVsVpTC-s/mqdefault.jpg" width="220" alt="I Self Hosted My Own Canva Alternative On A VPS" />
+      </a>
+      <br />
+      <sub><b>I Self Hosted My Own Canva Alternative On A VPS</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=piWo_aCmXq4">
         <img src="https://img.youtube.com/vi/piWo_aCmXq4/mqdefault.jpg" width="220" alt="This Open Source Project Is a Must in the Agentic E…" />
       </a>
@@ -36,13 +43,6 @@ Most people teach. I'd rather show you the actual build, including the parts tha
       </a>
       <br />
       <sub><b>Free Canva Alternative Nobody Is Talking About</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=TgMs2sULqEY">
-        <img src="https://img.youtube.com/vi/TgMs2sULqEY/mqdefault.jpg" width="220" alt="I Deployed My Full-Stack App Without Touching a Ser…" />
-      </a>
-      <br />
-      <sub><b>I Deployed My Full-Stack App Without Touching a Ser…</b></sub>
     </td>
   </tr>
 </table>
