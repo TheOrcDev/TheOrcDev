@@ -24,6 +24,13 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=sVQcj-B774c">
+        <img src="https://img.youtube.com/vi/sVQcj-B774c/mqdefault.jpg" width="220" alt="Vercel Just Gave AI Agents Their Own Slack" />
+      </a>
+      <br />
+      <sub><b>Vercel Just Gave AI Agents Their Own Slack</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=fXxVsVpTC-s">
         <img src="https://img.youtube.com/vi/fXxVsVpTC-s/mqdefault.jpg" width="220" alt="I Self Hosted My Own Canva Alternative On A VPS" />
       </a>
@@ -36,13 +43,6 @@ Most people teach. I'd rather show you the actual build, including the parts tha
       </a>
       <br />
       <sub><b>This Open Source Project Is a Must in the Agentic E…</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=n8iQUx4Is90">
-        <img src="https://img.youtube.com/vi/n8iQUx4Is90/mqdefault.jpg" width="220" alt="Free Canva Alternative Nobody Is Talking About" />
-      </a>
-      <br />
-      <sub><b>Free Canva Alternative Nobody Is Talking About</b></sub>
     </td>
   </tr>
 </table>
