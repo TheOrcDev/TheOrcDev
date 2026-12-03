@@ -25,10 +25,10 @@ Most people teach. I'd rather show you the actual build, including the parts tha
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=sVQcj-B774c">
-        <img src="https://img.youtube.com/vi/sVQcj-B774c/mqdefault.jpg" width="220" alt="Vercel Just Gave AI Agents Their Own Slack" />
+        <img src="https://img.youtube.com/vi/sVQcj-B774c/mqdefault.jpg" width="220" alt="Vercel Just Shipped A Headless Slack For AI Agents" />
       </a>
       <br />
-      <sub><b>Vercel Just Gave AI Agents Their Own Slack</b></sub>
+      <sub><b>Vercel Just Shipped A Headless Slack For AI Agents</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=fXxVsVpTC-s">
