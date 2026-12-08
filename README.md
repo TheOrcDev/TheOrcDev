@@ -24,6 +24,13 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=R2S8JaNQAjc">
+        <img src="https://img.youtube.com/vi/R2S8JaNQAjc/mqdefault.jpg" width="220" alt="TanStack Oracles Is Here" />
+      </a>
+      <br />
+      <sub><b>TanStack Oracles Is Here</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=sVQcj-B774c">
         <img src="https://img.youtube.com/vi/sVQcj-B774c/mqdefault.jpg" width="220" alt="Vercel Just Shipped A Headless Slack For AI Agents" />
       </a>
@@ -36,13 +43,6 @@ Most people teach. I'd rather show you the actual build, including the parts tha
       </a>
       <br />
       <sub><b>I Self Hosted My Own Canva Alternative On A VPS</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=piWo_aCmXq4">
-        <img src="https://img.youtube.com/vi/piWo_aCmXq4/mqdefault.jpg" width="220" alt="This Open Source Project Is a Must in the Agentic E…" />
-      </a>
-      <br />
-      <sub><b>This Open Source Project Is a Must in the Agentic E…</b></sub>
     </td>
   </tr>
 </table>
