@@ -25,10 +25,10 @@ Most people teach. I'd rather show you the actual build, including the parts tha
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=R2S8JaNQAjc">
-        <img src="https://img.youtube.com/vi/R2S8JaNQAjc/mqdefault.jpg" width="220" alt="TanStack Oracles Is Here" />
+        <img src="https://img.youtube.com/vi/R2S8JaNQAjc/mqdefault.jpg" width="220" alt="TanStack Just Made AI Agents Test Better" />
       </a>
       <br />
-      <sub><b>TanStack Oracles Is Here</b></sub>
+      <sub><b>TanStack Just Made AI Agents Test Better</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=sVQcj-B774c">
