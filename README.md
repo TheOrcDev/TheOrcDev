@@ -24,6 +24,13 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=89BuQaDLSN8">
+        <img src="https://img.youtube.com/vi/89BuQaDLSN8/mqdefault.jpg" width="220" alt="I Built A Website Where AI Builds UI Forever" />
+      </a>
+      <br />
+      <sub><b>I Built A Website Where AI Builds UI Forever</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=7AHtxuylZQU">
         <img src="https://img.youtube.com/vi/7AHtxuylZQU/mqdefault.jpg" width="220" alt="Shadcn&#39;s Biggest Change Yet Is Here" />
       </a>
@@ -36,13 +43,6 @@ Most people teach. I'd rather show you the actual build, including the parts tha
       </a>
       <br />
       <sub><b>TanStack Just Made AI Agents Test Better</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=sVQcj-B774c">
-        <img src="https://img.youtube.com/vi/sVQcj-B774c/mqdefault.jpg" width="220" alt="Vercel Just Shipped A Headless Slack For AI Agents" />
-      </a>
-      <br />
-      <sub><b>Vercel Just Shipped A Headless Slack For AI Agents</b></sub>
     </td>
   </tr>
 </table>
