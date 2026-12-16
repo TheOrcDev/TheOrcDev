@@ -24,6 +24,13 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=9dtDHgIfNVQ">
+        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="10 Delusional Prompts You Need Right Now" />
+      </a>
+      <br />
+      <sub><b>10 Delusional Prompts You Need Right Now</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=89BuQaDLSN8">
         <img src="https://img.youtube.com/vi/89BuQaDLSN8/mqdefault.jpg" width="220" alt="I Built A Website Where AI Builds UI Forever" />
       </a>
@@ -36,13 +43,6 @@ Most people teach. I'd rather show you the actual build, including the parts tha
       </a>
       <br />
       <sub><b>Shadcn&#39;s Biggest Change Yet Is Here</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=R2S8JaNQAjc">
-        <img src="https://img.youtube.com/vi/R2S8JaNQAjc/mqdefault.jpg" width="220" alt="TanStack Just Made AI Agents Test Better" />
-      </a>
-      <br />
-      <sub><b>TanStack Just Made AI Agents Test Better</b></sub>
     </td>
   </tr>
 </table>
