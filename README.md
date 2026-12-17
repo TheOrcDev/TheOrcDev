@@ -25,10 +25,10 @@ Most people teach. I'd rather show you the actual build, including the parts tha
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=9dtDHgIfNVQ">
-        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="10 Delusional Prompts You Need Right Now" />
+        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="Your AI Prompts Are Too Reasonable" />
       </a>
       <br />
-      <sub><b>10 Delusional Prompts You Need Right Now</b></sub>
+      <sub><b>Your AI Prompts Are Too Reasonable</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=89BuQaDLSN8">
