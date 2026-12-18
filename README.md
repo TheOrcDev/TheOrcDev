@@ -24,11 +24,18 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=9dtDHgIfNVQ">
-        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="Your AI Prompts Are Too Reasonable" />
+      <a href="https://www.youtube.com/watch?v=fDzMA90mO6A">
+        <img src="https://img.youtube.com/vi/fDzMA90mO6A/mqdefault.jpg" width="220" alt="4 Open Source Tools That Feel Illegal To Be Free" />
       </a>
       <br />
-      <sub><b>Your AI Prompts Are Too Reasonable</b></sub>
+      <sub><b>4 Open Source Tools That Feel Illegal To Be Free</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=9dtDHgIfNVQ">
+        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="10 Delusional Prompts You Need Right Now" />
+      </a>
+      <br />
+      <sub><b>10 Delusional Prompts You Need Right Now</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=89BuQaDLSN8">
@@ -36,13 +43,6 @@ Most people teach. I'd rather show you the actual build, including the parts tha
       </a>
       <br />
       <sub><b>I Built A Website Where AI Builds UI Forever</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=7AHtxuylZQU">
-        <img src="https://img.youtube.com/vi/7AHtxuylZQU/mqdefault.jpg" width="220" alt="Shadcn&#39;s Biggest Change Yet Is Here" />
-      </a>
-      <br />
-      <sub><b>Shadcn&#39;s Biggest Change Yet Is Here</b></sub>
     </td>
   </tr>
 </table>
