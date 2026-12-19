@@ -25,17 +25,17 @@ Most people teach. I'd rather show you the actual build, including the parts tha
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=fDzMA90mO6A">
-        <img src="https://img.youtube.com/vi/fDzMA90mO6A/mqdefault.jpg" width="220" alt="4 Open Source Tools That Feel Illegal To Be Free" />
+        <img src="https://img.youtube.com/vi/fDzMA90mO6A/mqdefault.jpg" width="220" alt="4 Free Tools That Should Cost Money" />
       </a>
       <br />
-      <sub><b>4 Open Source Tools That Feel Illegal To Be Free</b></sub>
+      <sub><b>4 Free Tools That Should Cost Money</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=9dtDHgIfNVQ">
-        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="10 Delusional Prompts You Need Right Now" />
+        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="Your AI Prompts Are Too Reasonable" />
       </a>
       <br />
-      <sub><b>10 Delusional Prompts You Need Right Now</b></sub>
+      <sub><b>Your AI Prompts Are Too Reasonable</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=89BuQaDLSN8">
