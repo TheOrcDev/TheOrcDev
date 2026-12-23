@@ -25,10 +25,10 @@ Most people teach. I'd rather show you the actual build, including the parts tha
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=fDzMA90mO6A">
-        <img src="https://img.youtube.com/vi/fDzMA90mO6A/mqdefault.jpg" width="220" alt="4 Open Source Tools That Feel Illegal To Be Free" />
+        <img src="https://img.youtube.com/vi/fDzMA90mO6A/mqdefault.jpg" width="220" alt="4 Free Tools That Should Cost Money" />
       </a>
       <br />
-      <sub><b>4 Open Source Tools That Feel Illegal To Be Free</b></sub>
+      <sub><b>4 Free Tools That Should Cost Money</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=9dtDHgIfNVQ">
