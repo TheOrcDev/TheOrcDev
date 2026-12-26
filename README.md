@@ -24,25 +24,25 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=fDzMA90mO6A">
-        <img src="https://img.youtube.com/vi/fDzMA90mO6A/mqdefault.jpg" width="220" alt="4 Open Source Tools That Feel Illegal To Be Free" />
+      <a href="https://www.youtube.com/watch?v=bYXxa2bBPmQ">
+        <img src="https://img.youtube.com/vi/bYXxa2bBPmQ/mqdefault.jpg" width="220" alt="Forget Rust. AI Agents Want Blood." />
       </a>
       <br />
-      <sub><b>4 Open Source Tools That Feel Illegal To Be Free</b></sub>
+      <sub><b>Forget Rust. AI Agents Want Blood.</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=fDzMA90mO6A">
+        <img src="https://img.youtube.com/vi/fDzMA90mO6A/mqdefault.jpg" width="220" alt="4 Free Tools That Should Cost Money" />
+      </a>
+      <br />
+      <sub><b>4 Free Tools That Should Cost Money</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=9dtDHgIfNVQ">
-        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="Your AI Prompts Are Too Reasonable" />
+        <img src="https://img.youtube.com/vi/9dtDHgIfNVQ/mqdefault.jpg" width="220" alt="10 Delusional Prompts You Need Right Now" />
       </a>
       <br />
-      <sub><b>Your AI Prompts Are Too Reasonable</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=89BuQaDLSN8">
-        <img src="https://img.youtube.com/vi/89BuQaDLSN8/mqdefault.jpg" width="220" alt="I Built A Website Where AI Builds UI Forever" />
-      </a>
-      <br />
-      <sub><b>I Built A Website Where AI Builds UI Forever</b></sub>
+      <sub><b>10 Delusional Prompts You Need Right Now</b></sub>
     </td>
   </tr>
 </table>
