@@ -25,10 +25,10 @@ Most people teach. I'd rather show you the actual build, including the parts tha
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=bYXxa2bBPmQ">
-        <img src="https://img.youtube.com/vi/bYXxa2bBPmQ/mqdefault.jpg" width="220" alt="Forget Rust. AI Agents Want Blood." />
+        <img src="https://img.youtube.com/vi/bYXxa2bBPmQ/mqdefault.jpg" width="220" alt="New programming language dropped and developers wen…" />
       </a>
       <br />
-      <sub><b>Forget Rust. AI Agents Want Blood.</b></sub>
+      <sub><b>New programming language dropped and developers wen…</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=fDzMA90mO6A">
