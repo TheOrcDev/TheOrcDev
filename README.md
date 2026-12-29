@@ -24,6 +24,13 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=cFbJ9rnRDjQ">
+        <img src="https://img.youtube.com/vi/cFbJ9rnRDjQ/mqdefault.jpg" width="220" alt="Claude Desktop literally INSTALLS MALWARE on your m…" />
+      </a>
+      <br />
+      <sub><b>Claude Desktop literally INSTALLS MALWARE on your m…</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=zUuILtMaCNQ">
         <img src="https://img.youtube.com/vi/zUuILtMaCNQ/mqdefault.jpg" width="220" alt="Blood team just dropped Bloodshot" />
       </a>
@@ -36,13 +43,6 @@ Most people teach. I'd rather show you the actual build, including the parts tha
       </a>
       <br />
       <sub><b>New programming language dropped and developers wen…</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=fDzMA90mO6A">
-        <img src="https://img.youtube.com/vi/fDzMA90mO6A/mqdefault.jpg" width="220" alt="4 Open Source Tools That Feel Illegal To Be Free" />
-      </a>
-      <br />
-      <sub><b>4 Open Source Tools That Feel Illegal To Be Free</b></sub>
     </td>
   </tr>
 </table>
