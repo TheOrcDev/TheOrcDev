@@ -25,17 +25,17 @@ Most people teach. I'd rather show you the actual build, including the parts tha
   <tr>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=cFbJ9rnRDjQ">
-        <img src="https://img.youtube.com/vi/cFbJ9rnRDjQ/mqdefault.jpg" width="220" alt="Claude Desktop literally INSTALLS MALWARE on your m…" />
+        <img src="https://img.youtube.com/vi/cFbJ9rnRDjQ/mqdefault.jpg" width="220" alt="Anthropic confirms Claude Desktop ran a device chec…" />
       </a>
       <br />
-      <sub><b>Claude Desktop literally INSTALLS MALWARE on your m…</b></sub>
+      <sub><b>Anthropic confirms Claude Desktop ran a device chec…</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=zUuILtMaCNQ">
-        <img src="https://img.youtube.com/vi/zUuILtMaCNQ/mqdefault.jpg" width="220" alt="Blood team just dropped Bloodshot" />
+        <img src="https://img.youtube.com/vi/zUuILtMaCNQ/mqdefault.jpg" width="220" alt="Did the Blood Team Just Build a Blender Killer?" />
       </a>
       <br />
-      <sub><b>Blood team just dropped Bloodshot</b></sub>
+      <sub><b>Did the Blood Team Just Build a Blender Killer?</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=bYXxa2bBPmQ">
