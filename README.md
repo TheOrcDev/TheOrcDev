@@ -24,11 +24,18 @@ Most people teach. I'd rather show you the actual build, including the parts tha
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=cFbJ9rnRDjQ">
-        <img src="https://img.youtube.com/vi/cFbJ9rnRDjQ/mqdefault.jpg" width="220" alt="Anthropic confirms Claude Desktop ran a device chec…" />
+      <a href="https://www.youtube.com/watch?v=Nuoyz2iUMCQ">
+        <img src="https://img.youtube.com/vi/Nuoyz2iUMCQ/mqdefault.jpg" width="220" alt="You can build anything with Blood" />
       </a>
       <br />
-      <sub><b>Anthropic confirms Claude Desktop ran a device chec…</b></sub>
+      <sub><b>You can build anything with Blood</b></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://www.youtube.com/watch?v=cFbJ9rnRDjQ">
+        <img src="https://img.youtube.com/vi/cFbJ9rnRDjQ/mqdefault.jpg" width="220" alt="Claude Desktop literally INSTALLS MALWARE on your m…" />
+      </a>
+      <br />
+      <sub><b>Claude Desktop literally INSTALLS MALWARE on your m…</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=zUuILtMaCNQ">
@@ -36,13 +43,6 @@ Most people teach. I'd rather show you the actual build, including the parts tha
       </a>
       <br />
       <sub><b>Did the Blood Team Just Build a Blender Killer?</b></sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://www.youtube.com/watch?v=bYXxa2bBPmQ">
-        <img src="https://img.youtube.com/vi/bYXxa2bBPmQ/mqdefault.jpg" width="220" alt="New programming language dropped and developers wen…" />
-      </a>
-      <br />
-      <sub><b>New programming language dropped and developers wen…</b></sub>
     </td>
   </tr>
 </table>
