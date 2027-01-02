@@ -32,17 +32,17 @@ Most people teach. I'd rather show you the actual build, including the parts tha
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=cFbJ9rnRDjQ">
-        <img src="https://img.youtube.com/vi/cFbJ9rnRDjQ/mqdefault.jpg" width="220" alt="Claude Desktop literally INSTALLS MALWARE on your m…" />
+        <img src="https://img.youtube.com/vi/cFbJ9rnRDjQ/mqdefault.jpg" width="220" alt="Did Claude Desktop check your hardware behind your…" />
       </a>
       <br />
-      <sub><b>Claude Desktop literally INSTALLS MALWARE on your m…</b></sub>
+      <sub><b>Did Claude Desktop check your hardware behind your…</b></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://www.youtube.com/watch?v=zUuILtMaCNQ">
-        <img src="https://img.youtube.com/vi/zUuILtMaCNQ/mqdefault.jpg" width="220" alt="Did the Blood Team Just Build a Blender Killer?" />
+        <img src="https://img.youtube.com/vi/zUuILtMaCNQ/mqdefault.jpg" width="220" alt="You said everyone would forget Blood in a week" />
       </a>
       <br />
-      <sub><b>Did the Blood Team Just Build a Blender Killer?</b></sub>
+      <sub><b>You said everyone would forget Blood in a week</b></sub>
     </td>
   </tr>
 </table>
